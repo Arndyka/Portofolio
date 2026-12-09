@@ -21,7 +21,7 @@ The production site has no runtime package dependencies, database, account syste
 ## Edit content
 
 - `content/profile.mjs`: biography, contact links, experience, education, skills, learning.
-- `content/projects.mjs`: nine bilingual case studies, roles, deliverables and limitations.
+- `content/projects.mjs`: bilingual case studies, roles, deliverables and limitations, including Transaction Scoring API & H2H.
 - `content/personal-projects.mjs`: RetailLens, Spendly and collaborative Date Planner, including public demo/source links.
 - `scripts/build.mjs`: page templates, metadata, sitemap and 404 pages.
 - `scripts/art.mjs`: original SVG project illustrations with sample/conceptual data.
@@ -31,7 +31,7 @@ The production site has no runtime package dependencies, database, account syste
 - `public/styles.css`: responsive visual system and print styles.
 - `public/app.js`: progressive enhancements for filters, mobile navigation and printing.
 - `public/motion.js` and `public/globe.js`: scroll reveals, persistent pause control and rotating canvas globe.
-- `public/illustrations.js`: sequential chart updates, opening curtains, flowing instrument waveform, a fixed single RF main lobe that narrows as it strengthens and broadens as it weakens, synchronized demo risk scores, retail bars, budget progress and calendar selection, using a shared clock for visible SVGs.
+- `public/illustrations.js`: sequential chart updates, opening curtains, flowing instrument waveform, a fixed single RF main lobe that narrows as it strengthens and broadens as it weakens, synchronized demo risk scores, a transaction scoring workflow, retail bars, budget progress and calendar selection, using a shared clock for visible SVGs.
 - `public/illustration-frames.js`: deterministic chart and monitoring frames. The demo total is the rounded mean of the four visible component scores; this is illustrative, not an actual scoring policy.
 - `public/assets/`: supplied portrait, locally hosted fonts with their licenses, favicon and social image.
 

@@ -3,7 +3,7 @@ import {test,expect} from '@playwright/test';
 for(const locale of ['', 'en/'])test(`${locale || 'id/'} project grid adapts from three to two to one readable columns`,async({page})=>{
  await page.emulateMedia({reducedMotion:'reduce'});
  await page.goto('/Portofolio/'+locale);
- for(const [width,columns] of [[1920,3],[1440,3],[1280,3],[1199,2],[960,2],[768,2],[700,1],[390,1],[320,1]]){
+ for(const [width,columns] of [[1920,3],[1440,3],[1280,3],[1200,3],[1199,2],[960,2],[768,2],[701,2],[700,1],[390,1],[320,1]]){
   await page.setViewportSize({width,height:900});
   const layout=await page.locator('.projects-grid').evaluate(grid=>{
    const cards=[...grid.children].map(card=>card.getBoundingClientRect());
@@ -17,11 +17,15 @@ for(const locale of ['', 'en/'])test(`${locale || 'id/'} project grid adapts fro
   expect(layout.clipped,`${width}px clipped card text`).toBe(false);
   expect(Math.min(...layout.bodySizes)).toBeGreaterThanOrEqual(16);
   if(columns===3){
-   const positions=await page.locator('.project-card').evaluateAll(cards=>cards.slice(6).map(card=>({
+   const positions=await page.locator('.project-card').evaluateAll(cards=>cards.map(card=>({
+    top:card.getBoundingClientRect().top,
     title:card.querySelector('h3').getBoundingClientRect().top,
     description:card.querySelector('.project-copy>p').getBoundingClientRect().top,
    })));
-   for(const field of ['title','description'])expect(Math.max(...positions.map(p=>p[field]))-Math.min(...positions.map(p=>p[field])),`${width}px aligned ${field}`).toBeLessThan(1);
+   for(const position of positions){
+    const row=positions.filter(card=>Math.abs(card.top-position.top)<1);
+    for(const field of ['title','description'])expect(Math.abs(position[field]-row[0][field]),`${width}px aligned ${field}`).toBeLessThan(1);
+   }
   }
  }
 });

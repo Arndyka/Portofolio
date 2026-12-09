@@ -15,7 +15,29 @@ export const projects=[
   boundary:L('Studi kasus merangkum hasil penugasan OJT dalam ODP IT. Visual menggunakan data contoh. Nilai skor ilustratif bukan penilaian keamanan sesungguhnya. Studi kasus tidak memuat log, identitas pengguna, alamat jaringan, atau konfigurasi internal.','This case study summarizes OJT assignment deliverables within the ODP IT program. Visuals use sample data. Illustrative scores are not actual security assessments. This case study contains no logs, user identities, network addresses, or internal configuration.')
  },
  {
-  id:'radar',category:'engineering',year:'2025',kind:'radar',number:'02',title:'RiverSense · FMCW Radar',
+  id:'transaction-scoring',category:'ai',year:'2026',kind:'scoring',number:'02',title:'Transaction Scoring API & H2H',
+  subtitle:L('Evaluasi scoring risiko transaksi perbankan berbasis aturan.','Rule-based risk scoring evaluation for banking transactions.'),
+  summary:L('Dalam penugasan OJT pada ODP IT Batch 328 Bank Mandiri, saya berkontribusi pada alur scoring berbasis SQL untuk evaluasi risiko transaksi kanal API dan H2H. Hasil pekerjaan mencakup tabel scoring, skrip validasi dengan data sintetis, perbandingan precision dan recall, serta dokumentasi pertimbangan pemilihan kandidat aturan.','As part of my OJT assignment in Bank Mandiri’s ODP IT Batch 328, I contributed to SQL scoring workflows for transaction risk evaluation across API and H2H channels. Deliverables included scoring tables, validation scripts using synthetic data, precision and recall comparisons, and documentation of rule-selection trade-offs.'),
+  context:L('PENUGASAN OJT · ODP IT','OJT ASSIGNMENT · ODP IT'),
+  role:L('Pengembangan dan validasi analitik · OJT','Analytics development and validation · OJT'),
+  stack:['Hive SQL (Hue)','Python','PySpark / pandas','DuckDB','SQLGlot'],
+  challenge:L('Kandidat kombinasi aturan risiko transaksi perlu dibandingkan dengan metode yang konsisten. Precision mengukur proporsi penandaan yang tepat, sedangkan recall mengukur seberapa banyak kasus berisiko yang berhasil teridentifikasi dalam evaluasi.','Candidate combinations of transaction risk rules need a consistent basis for comparison. Precision measures the share of correct flags, while recall measures the share of labeled risk cases identified in the evaluation.'),
+  contribution:L('Kontribusi saya mencakup penyiapan logika kombinasi aturan dan tabel scoring dengan Hive SQL di Hue, pengujian ulang SQL secara lokal dengan data sintetis, serta pemeriksaan metrik evaluasi menggunakan Python, PySpark, dan pandas.','My contributions covered Hive SQL rule-combination logic and scoring tables in Hue, local SQL replay with synthetic data, and evaluation metric checks using Python, PySpark, and pandas.'),
+  approach:[
+   L('Menyusun logika scoring dan penanda kombinasi aturan agar setiap kandidat dapat dievaluasi secara konsisten.','Structure scoring logic and rule-combination flags so each candidate can be evaluated consistently.'),
+   L('Menguji ulang logika SQL dengan data sintetis di DuckDB dan menggunakan SQLGlot untuk konversi dialek SQL.','Replay SQL logic using synthetic data in DuckDB and use SQLGlot to translate between SQL dialects.'),
+   L('Membandingkan precision dan recall antar kandidat serta mendokumentasikan pertimbangan penyetelan aturan.','Compare precision and recall across candidates and document rule-tuning trade-offs.')
+  ],
+  outputs:[
+   L('Query dan tabel scoring berbasis Hive SQL untuk evaluasi kombinasi aturan pada kanal API dan H2H.','Hive SQL queries and scoring tables for evaluating rule combinations across API and H2H channels.'),
+   L('Skrip pengujian ulang SQL dengan data sintetis serta pemeriksaan hasil perhitungan metrik.','Scripts for replaying SQL with synthetic data and cross-checking metric calculations.'),
+   L('Perbandingan precision dan recall serta dokumentasi dasar pemilihan kandidat.','Precision and recall comparisons and documentation of the rationale for candidate selection.')
+  ],
+  reflection:L('Saya memperkuat kemampuan menyusun SQL yang dapat diuji ulang, memvalidasi hasil analisis, serta menjelaskan trade-off antara precision dan recall dalam evaluasi aturan risiko transaksi.','I strengthened my ability to write reproducible SQL, validate analytical results, and explain precision–recall trade-offs in transaction risk rule evaluation.'),
+  boundary:L('Cakupan studi kasus adalah pengembangan dan evaluasi analitik secara offline dalam penugasan OJT. Diagram menggambarkan alur analisis secara konseptual.','This case study covers offline analytics development and evaluation during my OJT assignment. The diagram illustrates the analytical workflow.')
+ },
+ {
+  id:'radar',category:'engineering',year:'2025',kind:'radar',number:'03',title:'RiverSense · FMCW Radar',
   subtitle:L('Mengolah sinyal FMCW dan memvisualisasikan pengukuran sungai.','Processed FMCW signals and visualized river measurements.'),
   summary:L('Sebagai anggota tim capstone, saya berkontribusi pada pengumpulan dan analisis data, visualisasi, serta desain perangkat radar FMCW. Tim menghasilkan prototipe estimasi debit sungai yang mencakup pemrosesan pada Raspberry Pi, penyimpanan di Supabase, dan dashboard web.','As a capstone team member, I contributed to data collection and analysis, visualization, and FMCW radar hardware design. The team produced a river-discharge estimation prototype with Raspberry Pi processing, Supabase storage, and a web dashboard.'),
   context:L('CAPSTONE · PROYEK KELOMPOK','CAPSTONE · TEAM PROJECT'),role:L('Pengumpulan & analisis data, visualisasi, desain perangkat','Data collection & analysis, visualization, hardware design'),
@@ -28,7 +50,7 @@ export const projects=[
   boundary:L('“RiverSense” adalah nama tampilan untuk portofolio. Judul akademik: Sistem Estimasi Debit Air Sungai Berbasis Radar untuk Mendukung Mitigasi Dini Banjir. Hasil merupakan kerja tim; grafik hanya ilustrasi, bukan data pengujian.','“RiverSense” is a portfolio display name. Academic title: Radar-Based River Water Discharge Estimation System to Support Early Flood Mitigation. Deliverables are team work; charts are illustrative, not experimental data.')
  },
  {
-  id:'stunting',category:'data',year:'AKADEMIK',kind:'data',number:'03',title:'Stunting Monitoring',
+  id:'stunting',category:'data',year:'AKADEMIK',kind:'data',number:'04',title:'Stunting Monitoring',
   subtitle:L('Mengolah data dan menyajikan analisis tren melalui dashboard web.','Processed data and presented trend analysis in a web dashboard.'),
   summary:L('Saya berperan dalam pengumpulan, analisis, dan visualisasi data untuk dashboard pemantauan stunting. Hasil proyek akademik berupa dashboard web yang menyajikan pola dan tren serta mengeksplorasi pemrosesan berbasis AI melalui layanan cloud dan integrasi API.','I contributed to data collection, analysis, and visualization for a stunting-monitoring dashboard. The academic project produced a web dashboard presenting patterns and trends and exploring AI-based processing through cloud services and API integration.'),
   context:L('PROYEK AKADEMIK · DATA','ACADEMIC PROJECT · DATA'),role:L('Data collector, analyst & visualizer','Data collector, analyst & visualizer'),
@@ -41,7 +63,7 @@ export const projects=[
   boundary:L('Ringkasan berdasarkan CV dan portofolio pribadi. Tidak menyatakan validasi klinis, akurasi prediksi, atau penggunaan oleh institusi kesehatan. Grafik menggunakan data contoh.','Summary based on the personal CV and portfolio. It does not claim clinical validation, prediction accuracy, or adoption by a healthcare institution. Charts use sample data.')
  },
  {
-  id:'iot-curtain',category:'engineering',year:'2025',kind:'iot',number:'04',title:'Smart Curtain',
+  id:'iot-curtain',category:'engineering',year:'2025',kind:'iot',number:'05',title:'Smart Curtain',
   subtitle:L('Berkontribusi pada prototipe tirai otomatis dan kendali melalui Blynk.','Contributed to an automated curtain prototype with Blynk control.'),
   summary:L('Saya terlibat sebagai anggota tim pada pengembangan prototipe tirai otomatis berbasis ESP32. Hasil kelompok menggabungkan pembacaan LDR dan DHT22, kendali motor servo, serta pemantauan dan kontrol melalui Blynk, disertai laporan integrasi sistem.','I participated as a team member in developing an ESP32-based automated curtain prototype. The team prototype combines LDR and DHT22 readings, servo control, and Blynk monitoring and control, supported by a system-integration report.'),
   context:L('MIKROPROSESOR & IOT · KELOMPOK','MICROPROCESSORS & IOT · TEAM'),role:L('Anggota tim pengembangan sistem','System development team member'),
@@ -54,7 +76,7 @@ export const projects=[
   boundary:L('Prototipe akademik untuk satu jendela dan satu ruangan. Tidak mengklaim penghematan energi terukur. Diagram merupakan ilustrasi arsitektur sistem.','An academic prototype for one window and one room. No measured energy savings are claimed. The diagram illustrates the system architecture.')
  },
  {
-  id:'antenna',category:'engineering',year:'2023 — 2026',kind:'antenna',number:'05',title:'Antenna & RF Research',
+  id:'antenna',category:'engineering',year:'2023 — 2026',kind:'antenna',number:'06',title:'Antenna & RF Research',
   subtitle:L('Mendukung desain, fabrikasi, dan evaluasi prototipe antena.','Supported antenna prototype design, fabrication, and evaluation.'),
   summary:L('Sebagai asisten riset, saya melakukan perhitungan analitis, simulasi elektromagnetik, fabrikasi, dan evaluasi antena bersama tim laboratorium. Kontribusi mencakup model desain, prototipe, perbandingan hasil simulasi dan pengukuran, serta dokumentasi teknis riset.','As a research assistant, I carried out analytical calculations, electromagnetic simulations, fabrication, and antenna evaluation with the laboratory team. My contributions included design models, prototypes, simulation-to-measurement comparisons, and technical research documentation.'),
   context:L('LABORATORIUM · RISET','LABORATORY · RESEARCH'),role:L('Asisten riset antena','Antenna research assistant'),
@@ -67,7 +89,7 @@ export const projects=[
   boundary:L('Studi kasus merangkum pengalaman laboratorium, bukan klaim hasil satu desain tertentu. Diagram pola radiasi bersifat konseptual. Tidak ada klaim penghargaan kompetisi.','This case study summarizes laboratory experience, not the results of one specific design. The radiation pattern is conceptual. No competition awards are claimed.')
  },
  {
-  id:'practicum',category:'leadership',year:'2025 — 2026',kind:'lab',number:'06',title:'Transmission Lab Practicum',
+  id:'practicum',category:'leadership',year:'2025 — 2026',kind:'lab',number:'07',title:'Transmission Lab Practicum',
   subtitle:L('Menyusun modul dan mengoordinasikan praktikum dasar transmisi.','Prepared modules and coordinated basic transmission practicums.'),
   summary:L('Sebagai Koordinator Divisi Praktikum, saya mengoordinasikan tim, menyusun skema, modul, tugas, dan panduan operasional, serta mendampingi eksperimen mahasiswa. Hasil pekerjaan mencakup perangkat pembelajaran praktikum dasar transmisi dan pelaksanaan sesi RF serta teknik pengukuran.','As Practicum Division Coordinator, I coordinated the team, prepared schemes, modules, assignments, and operating guidelines, and supported student experiments. Deliverables included basic-transmission practicum learning materials and delivery of RF and measurement-technique sessions.'),
   context:L('LABORATORIUM · LEADERSHIP','LABORATORY · LEADERSHIP'),role:L('Koordinator Divisi Praktikum','Practicum Division Coordinator'),

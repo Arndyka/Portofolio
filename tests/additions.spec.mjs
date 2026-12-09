@@ -3,7 +3,7 @@ import AxeBuilder from '@axe-core/playwright';
 test('retail and personal apps join both locales with usable demo and source links',async({page})=>{
  for(const locale of ['', 'en/']){
   await page.goto('/Portofolio/'+locale);
-  await expect(page.locator('.project-card')).toHaveCount(9);
+  await expect(page.locator('.project-card')).toHaveCount(10);
   await page.getByRole('button',{name:/Personal Apps|Aplikasi Pribadi/}).click();
   await expect(page.locator('.project-card:visible')).toHaveCount(2);
   for(const slug of ['retail','spendly','date-planner']){

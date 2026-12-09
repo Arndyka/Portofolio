@@ -72,6 +72,12 @@ export function initializeIllustrations(motion) {
         });
       }};
     }
+    if (kind === 'scoring') {
+      const flow=find('.scoring-flow');
+      return {svg, draw(time) {
+        flow.setAttribute('stroke-dashoffset',(-time * 12 % 16).toFixed(2));
+      }};
+    }
     if (kind === 'lab') {
       const wave=find('.lab-wave');
       return { svg, draw(time) {
