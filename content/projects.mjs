@@ -15,26 +15,24 @@ export const projects=[
   boundary:L('Studi kasus merangkum hasil penugasan OJT dalam ODP IT. Visual menggunakan data contoh. Nilai skor ilustratif bukan penilaian keamanan sesungguhnya. Studi kasus tidak memuat log, identitas pengguna, alamat jaringan, atau konfigurasi internal.','This case study summarizes OJT assignment deliverables within the ODP IT program. Visuals use sample data. Illustrative scores are not actual security assessments. This case study contains no logs, user identities, network addresses, or internal configuration.')
  },
  {
-  id:'transaction-scoring',category:'ai',year:'2026',kind:'scoring',number:'02',title:'Transaction Scoring API & H2H',
-  subtitle:L('Evaluasi scoring risiko transaksi perbankan berbasis aturan.','Rule-based risk scoring evaluation for banking transactions.'),
-  summary:L('Dalam penugasan OJT pada ODP IT Batch 328 Bank Mandiri, saya berkontribusi pada alur scoring berbasis SQL untuk evaluasi risiko transaksi kanal API dan H2H. Hasil pekerjaan mencakup tabel scoring, skrip validasi dengan data sintetis, perbandingan precision dan recall, serta dokumentasi pertimbangan pemilihan kandidat aturan.','As part of my OJT assignment in Bank Mandiri’s ODP IT Batch 328, I contributed to SQL scoring workflows for transaction risk evaluation across API and H2H channels. Deliverables included scoring tables, validation scripts using synthetic data, precision and recall comparisons, and documentation of rule-selection trade-offs.'),
+  id:'transaction-scoring',category:'ai',year:'2026',kind:'scoring',number:'02',title:'Transaction Scoring',
+  subtitle:L('Analisis data dan dokumentasi pendukung evaluasi transaksi.','Data analysis and documentation supporting transaction evaluation.'),
+  summary:L('Dalam penugasan OJT, saya berkontribusi pada analisis Transaction Scoring, peninjauan data, dan penyusunan dokumentasi pendukung.','During my OJT assignment, I contributed to Transaction Scoring analysis, data review, and supporting documentation.'),
   context:L('PENUGASAN OJT · ODP IT','OJT ASSIGNMENT · ODP IT'),
-  role:L('Pengembangan dan validasi analitik · OJT','Analytics development and validation · OJT'),
-  stack:['Hive SQL (Hue)','Python','PySpark / pandas','DuckDB','SQLGlot'],
-  challenge:L('Kandidat kombinasi aturan risiko transaksi perlu dibandingkan dengan metode yang konsisten. Precision mengukur proporsi penandaan yang tepat, sedangkan recall mengukur seberapa banyak kasus berisiko yang berhasil teridentifikasi dalam evaluasi.','Candidate combinations of transaction risk rules need a consistent basis for comparison. Precision measures the share of correct flags, while recall measures the share of labeled risk cases identified in the evaluation.'),
-  contribution:L('Kontribusi saya mencakup penyiapan logika kombinasi aturan dan tabel scoring dengan Hive SQL di Hue, pengujian ulang SQL secara lokal dengan data sintetis, serta pemeriksaan metrik evaluasi menggunakan Python, PySpark, dan pandas.','My contributions covered Hive SQL rule-combination logic and scoring tables in Hue, local SQL replay with synthetic data, and evaluation metric checks using Python, PySpark, and pandas.'),
+  role:L('Analisis data dan dokumentasi · OJT','Data analysis and documentation · OJT'),
+  stack:['Data analysis','Data validation','Technical documentation'],
+  challenge:L('Menyajikan informasi analisis secara terstruktur agar mudah ditinjau oleh tim.','Present analytical information clearly to support team review.'),
+  contribution:L('Mendukung peninjauan data, penyusunan ringkasan analisis, serta dokumentasi hasil pekerjaan.','Supported data review, analytical summaries, and documentation of findings.'),
   approach:[
-   L('Menyusun logika scoring dan penanda kombinasi aturan agar setiap kandidat dapat dievaluasi secara konsisten.','Structure scoring logic and rule-combination flags so each candidate can be evaluated consistently.'),
-   L('Menguji ulang logika SQL dengan data sintetis di DuckDB dan menggunakan SQLGlot untuk konversi dialek SQL.','Replay SQL logic using synthetic data in DuckDB and use SQLGlot to translate between SQL dialects.'),
-   L('Membandingkan precision dan recall antar kandidat serta mendokumentasikan pertimbangan penyetelan aturan.','Compare precision and recall across candidates and document rule-tuning trade-offs.')
+   L('Meninjau kelengkapan dan konsistensi data.','Review data completeness and consistency.'),
+   L('Merangkum hasil analisis untuk kebutuhan tim.','Summarize analysis for the team.')
   ],
   outputs:[
-   L('Query dan tabel scoring berbasis Hive SQL untuk evaluasi kombinasi aturan pada kanal API dan H2H.','Hive SQL queries and scoring tables for evaluating rule combinations across API and H2H channels.'),
-   L('Skrip pengujian ulang SQL dengan data sintetis serta pemeriksaan hasil perhitungan metrik.','Scripts for replaying SQL with synthetic data and cross-checking metric calculations.'),
-   L('Perbandingan precision dan recall serta dokumentasi dasar pemilihan kandidat.','Precision and recall comparisons and documentation of the rationale for candidate selection.')
+   L('Ringkasan analisis dan catatan peninjauan.','Analytical summaries and review notes.'),
+   L('Dokumentasi pendukung pekerjaan.','Supporting technical documentation.')
   ],
-  reflection:L('Saya memperkuat kemampuan menyusun SQL yang dapat diuji ulang, memvalidasi hasil analisis, serta menjelaskan trade-off antara precision dan recall dalam evaluasi aturan risiko transaksi.','I strengthened my ability to write reproducible SQL, validate analytical results, and explain precision–recall trade-offs in transaction risk rule evaluation.'),
-  boundary:L('Cakupan studi kasus adalah pengembangan dan evaluasi analitik secara offline dalam penugasan OJT. Diagram menggambarkan alur analisis secara konseptual.','This case study covers offline analytics development and evaluation during my OJT assignment. The diagram illustrates the analytical workflow.')
+  reflection:L('Memperkuat ketelitian analisis, dokumentasi teknis, dan koordinasi tim.','Strengthened analytical accuracy, technical documentation, and team coordination.'),
+  boundary:L('Ringkasan tingkat umum untuk portofolio profesional.','A high-level summary for a professional portfolio.')
  },
  {
   id:'radar',category:'engineering',year:'2025',kind:'radar',number:'03',title:'RiverSense · FMCW Radar',

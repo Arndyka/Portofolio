@@ -10,7 +10,7 @@ test('home introduces the owner and real content without console errors',async({
 });
 test('filters show matching projects and restore the whole collection',async({page})=>{
  await page.goto(home);await page.getByRole('button',{name:'AI & Banking',exact:true}).click();
- await expect(page.locator('.project-card:visible h3')).toHaveText(['AI-Powered Access/session Monitoring','Transaction Scoring API & H2H']);
+ await expect(page.locator('.project-card:visible h3')).toHaveText(['AI-Powered Access/session Monitoring','Transaction Scoring']);
  await expect(page.getByRole('button',{name:'AI & Banking',exact:true})).toHaveAttribute('aria-pressed','true');
  await expect(page.locator('#project-count')).toContainText('2');
  await page.getByRole('button',{name:'Semua',exact:true}).click();

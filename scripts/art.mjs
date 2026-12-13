@@ -14,10 +14,10 @@ function scoringArt(l){
   <rect x="448" y="110" width="91" height="110" rx="8"/>
  </g>
  <g text-anchor="middle" font-family="monospace" fill="#cce8df">
-  <text x="100.5" y="114" font-size="18">API</text>
-  <text x="100.5" y="228" font-size="18">H2H</text>
-  <text x="300" y="120" font-size="22" fill="#a5e4cf">SQL</text>
-  <text x="300" y="219" font-size="15">${l==='id'?'SKOR &amp; EVALUASI':'SCORE &amp; EVALUATE'}</text>
+  <text x="100.5" y="114" font-size="18">DATA</text>
+  <text x="100.5" y="228" font-size="15">${l==='id'?'CATATAN':'NOTES'}</text>
+  <text x="300" y="120" font-size="22" fill="#a5e4cf">SCORING</text>
+  <text x="300" y="219" font-size="15">${l==='id'?'RINGKASAN':'OVERVIEW'}</text>
   <text x="493.5" y="199" font-size="14">${l==='id'?'TINJAUAN':'REVIEW'}</text>
  </g>
  <path d="M244 142H356M244 193H356" stroke="#426371"/>
